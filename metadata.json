@@ -1,0 +1,9 @@
+{
+  "name": "intelpressglobal.com",
+  "description": "Enterprise AI systems for workflow automation, travel intelligence, and document management.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone",
+    "geolocation"
+  ]
+}
